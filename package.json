@@ -1,0 +1,23 @@
+{
+  "name": "dark-create-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dark Create Modular Backend Server (Auth, Email Verification, Gemini AI Proxy, Heavy 2GB-12GB+ Project Streaming & Security Vault)",
+  "scripts": {
+    "dev": "tsx ../server.ts",
+    "start": "node ../server.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2"
+  }
+}
