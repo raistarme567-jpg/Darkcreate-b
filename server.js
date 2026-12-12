@@ -11,7 +11,7 @@ import express from 'express';
 // CORS (https://darkcreate.netlify.app), health checks, and command/data exchange.
 // ==============================================================================
 
-const DEFAULT_FRONTEND_URL = 'https://darkcreate.netlify.app';
+const DEFAULT_FRONTEND_URL = 'https://darkcreate.netlify.app/';
 const PORT = Number(process.env.PORT || process.env.SERVER_PORT || 3000);
 
 function isPopulatedEnv(raw) {
@@ -125,8 +125,8 @@ function resolveCorsOrigin(requestOrigin) {
     const parsed = new URL(normalizedIncoming);
     const host = parsed.hostname.toLowerCase();
     if (
-      host === 'darkcreate.netlify.app' ||
-      host.endsWith('--darkcreate.netlify.app') ||
+      host === 'https://darkcreate.netlify.app/' ||
+      host.endsWith('--https://darkcreate.netlify.app/') ||
       host.endsWith('.netlify.app') ||
       host.endsWith('.run.app') ||
       host === 'localhost' ||
