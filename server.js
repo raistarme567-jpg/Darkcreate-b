@@ -125,8 +125,8 @@ function resolveCorsOrigin(requestOrigin) {
     const parsed = new URL(normalizedIncoming);
     const host = parsed.hostname.toLowerCase();
     if (
-      host === 'https://darkcreate.netlify.app/' ||
-      host.endsWith('--https://darkcreate.netlify.app/') ||
+      host === 'darkcreate.netlify.app' ||
+      host.endsWith('--darkcreate.netlify.app') ||
       host.endsWith('.netlify.app') ||
       host.endsWith('.run.app') ||
       host === 'localhost' ||
