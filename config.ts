@@ -1,6 +1,6 @@
 import type { Request, Response } from 'express';
 
-export const DEFAULT_FRONTEND_URL = 'https://darkcreate.netlify.app';
+export const DEFAULT_FRONTEND_URL = 'https://darkcreate.netlify.app/';
 
 /**
  * Normalizes a base URL by trimming whitespace and stripping any trailing slashes
